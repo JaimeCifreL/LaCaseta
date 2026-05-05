@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interiorismo | SaCaseta</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    :root {
+      --sand:#f7f6f3;
+      --warm:#ece7de;
+      --gold:#bfa37a;
+      --dark:#2c2c2a;
+      --muted:#7a6c53;
+    }
+
+    body {
+      background: var(--sand);
+      font-family: 'Inter', sans-serif;
+      color: var(--dark);
+    }
+
+    /* HERO EDITORIAL */
+    .int-hero {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      min-height:75vh;
+      padding-top:80px;
+    }
+
+    .int-hero__text {
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      padding:5rem;
+    }
+
+    .int-hero__eyebrow {
+      font-size:.75rem;
+      letter-spacing:.2em;
+      text-transform:uppercase;
+      color:var(--gold);
+      margin-bottom:1rem;
+    }
+
+    .int-hero__title {
+      font-family:'Playfair Display', serif;
+      font-size:clamp(3rem,5vw,4.5rem);
+      line-height:1.05;
+      margin-bottom:1.5rem;
+    }
+
+    .int-hero__desc {
+      color:var(--muted);
+      max-width:420px;
+      line-height:1.7;
+      font-weight:300;
+    }
+
+    .int-hero__img img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      filter:brightness(.92);
+    }
+
+    /* INTRO */
+    .int-intro {
+      text-align:center;
+      padding:6rem 2rem;
+      max-width:800px;
+      margin:auto;
+    }
+
+    .int-intro h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.4rem;
+      margin-bottom:1rem;
+    }
+
+    .int-intro p {
+      color:var(--muted);
+      line-height:1.8;
+      font-weight:300;
+    }
+
+    /* BLOQUES */
+    .int-block {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      align-items:center;
+      gap:4rem;
+      padding:6rem 2.5rem;
+      max-width:1200px;
+      margin:auto;
+    }
+
+    .int-block.reverse {
+      direction:rtl;
+    }
+
+    .int-block.reverse * {
+      direction:ltr;
+    }
+
+    .int-block img {
+      width:100%;
+      border-radius:6px;
+    }
+
+    .int-block__content h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem;
+      margin-bottom:1rem;
+    }
+
+    .int-block__content p {
+      color:var(--muted);
+      line-height:1.8;
+      font-weight:300;
+      max-width:420px;
+    }
+
+    /* FRASE */
+    .int-quote {
+      background:var(--dark);
+      color:white;
+      text-align:center;
+      padding:5rem 2rem;
+      font-family:'Playfair Display', serif;
+      font-size:2rem;
+      font-style:italic;
+    }
+
+    /* GALERÍA */
+    .int-gallery {
+      display:grid;
+      grid-template-columns:1fr 1fr 1fr;
+      gap:1rem;
+      padding:4rem 2rem;
+    }
+
+    .int-gallery img {
+      width:100%;
+      height:280px;
+      object-fit:cover;
+    }
+
+    /* CTA */
+    .int-cta {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      min-height:40vh;
+    }
+
+    .int-cta img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .int-cta__content {
+      background:var(--warm);
+      padding:4rem;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+    }
+
+    .int-cta__content h2 {
+      font-family:'Playfair Display', serif;
+      font-size:2.2rem;
+      margin-bottom:1rem;
+    }
+
+    .int-cta__content p {
+      color:var(--muted);
+      margin-bottom:2rem;
+    }
+
+    .int-cta__btn {
+      background:var(--dark);
+      color:white;
+      padding:.9rem 2rem;
+      text-decoration:none;
+      font-size:.8rem;
+      letter-spacing:.1em;
+      text-transform:uppercase;
+      width:fit-content;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width:900px){
+      .int-hero,
+      .int-block,
+      .int-cta {
+        grid-template-columns:1fr;
+      }
+
+      .int-hero__text {
+        padding:3rem 2rem;
+      }
+
+      .int-gallery {
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div id="header-placeholder"></div>
+
+<!-- HERO -->
+<section class="int-hero">
+  <div class="int-hero__text">
+    <p class="int-hero__eyebrow">Interiorismo</p>
+    <h1 class="int-hero__title">Creamos espacios<br>que hablan de ti.</h1>
+    <p class="int-hero__desc">
+      Diseñamos contigo, no para ti. Cada proyecto nace de entender cómo vives.
+    </p>
+  </div>
+  <div class="int-hero__img">
+    <img src="img/carrusel1.jpg">
+  </div>
+</section>
+
+<!-- INTRO -->
+<section class="int-intro">
+  <h2>No diseñamos espacios. Diseñamos cómo se viven.</h2>
+  <p>
+    Transformamos ideas en espacios reales, funcionales y con identidad.
+  </p>
+</section>
+
+<!-- BLOQUES -->
+<section class="int-block">
+  <img src="img/carrusel1.jpg">
+  <div class="int-block__content">
+    <h2>Proyectos Contract</h2>
+    <p>Espacios que funcionan y transmiten carácter. Cada decisión tiene sentido.</p>
+  </div>
+</section>
+
+<section class="int-block reverse">
+  <img src="img/carrusel2.jpg">
+  <div class="int-block__content">
+    <h2>Exterior</h2>
+    <p>Materiales y entorno integrados para crear espacios naturales.</p>
+  </div>
+</section>
+
+<section class="int-block">
+  <img src="img/carrusel3.jpg">
+  <div class="int-block__content">
+    <h2>Interiorismo & Arquitectura</h2>
+    <p>Desde viviendas completas hasta espacios pequeños con identidad.</p>
+  </div>
+</section>
+
+<!-- FRASE -->
+<div class="int-quote">
+  “Un espacio bien diseñado no se ve. Se siente.”
+</div>
+
+<!-- GALERÍA -->
+<section class="int-gallery">
+  <img src="img/carrusel1.jpg">
+  <img src="img/carrusel2.jpg">
+  <img src="img/carrusel3.jpg">
+</section>
+
+<!-- CTA -->
+<section class="int-cta">
+  <img src="img/carrusel2.jpg">
+  <div class="int-cta__content">
+    <h2>Cuéntanos tu idea</h2>
+    <p>Y vemos juntos cómo convertirla en un espacio real.</p>
+    <a href="#" class="int-cta__btn">Empezar proyecto</a>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+</body>
+<script>
+  // ── Carga header y footer ────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function () {
+
+  const headerPromise = fetch('components/header.html')
+    .then(res => res.text())
+    .then(html => {
+      document.getElementById('header-placeholder').innerHTML = html;
+    });
+
+  fetch('components/footer.html')
+    .then(res => res.text())
+    .then(html => {
+      const el = document.getElementById('footer-placeholder');
+      if (el) el.innerHTML = html;
+    });
+
+  // ── Menú hamburguesa ───────────────────────────────────────────────────────
+  // Se inicializa DESPUÉS del fetch para que los elementos existan en el DOM
+  headerPromise.then(() => {
+    initMenu();
+  });
+
+});
+
+function initMenu() {
+  const toggle = document.getElementById('menuToggle');
+  const nav    = document.getElementById('nav');
+
+  if (!toggle || !nav) return;
+
+  function openMenu() {
+    nav.classList.add('open');
+    toggle.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMenu() {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    nav.classList.contains('open') ? closeMenu() : openMenu();
+  });
+
+  // Cierra al hacer clic en un enlace
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', closeMenu);
+  });
+
+  // Cierra al redimensionar a pantalla grande
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) closeMenu();
+  });
+
+  // NO cerramos en scroll — en móvil hace que no puedas abrir el menú
+  // si la página ya está en movimiento
+}
+</script>
+</html>

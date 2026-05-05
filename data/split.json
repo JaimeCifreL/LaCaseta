@@ -1,0 +1,20 @@
+[
+  {
+    "title": "Espacios que se sienten",
+    "text": "No se trata solo de cómo se ve, sino de cómo se vive. Cada proyecto es diferente.",
+    "image": "img/carrusel1.jpg",
+    "reverse": false
+  },
+  {
+    "title": "Materiales con historia",
+    "text": "Nos gusta trabajar con piezas que tienen carácter y que envejecen bien con el tiempo.",
+    "image": "img/carrusel2.jpg",
+    "reverse": true
+  },
+  {
+    "title": "Diseño contigo",
+    "text": "No imponemos estilos. Construimos espacios contigo, paso a paso.",
+    "image": "img/carrusel3.jpg",
+    "reverse": false
+  }
+]

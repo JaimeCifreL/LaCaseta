@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Bandejas",
+    "category": "accesorios",
+    "image": "img/carrusel1.jpg"
+  },
+  {
+    "title": "Menaje de cocina",
+    "category": "accesorios",
+    "image": "img/carrusel2.jpg"
+  },
+  {
+    "title": "Artesanía local",
+    "category": "artesania",
+    "image": "img/carrusel3.jpg"
+  },
+  {
+    "title": "Espejos",
+    "category": "pared",
+    "image": "img/carrusel1.jpg"
+  },
+  {
+    "title": "Iluminación sobremesa",
+    "category": "iluminacion",
+    "image": "img/carrusel2.jpg"
+  },
+  {
+    "title": "Alfombras",
+    "category": "textiles",
+    "image": "img/carrusel3.jpg"
+  }
+]

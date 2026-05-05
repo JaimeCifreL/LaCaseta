@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proyectos | SaCaseta</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <style>
+    :root {
+      --sand:#f7f6f3;
+      --warm:#ece7de;
+      --gold:#bfa37a;
+      --dark:#2c2c2a;
+      --muted:#7a6c53;
+      --white:#fff;
+    }
+
+    body { background:var(--sand); font-family:'Inter'; color:var(--dark); }
+
+    /* HERO */
+    .projects-hero {
+      padding: 8rem 2.5rem 4rem;
+      text-align:center;
+    }
+
+    .projects-hero__eyebrow {
+      font-size:0.75rem;
+      letter-spacing:0.25em;
+      text-transform:uppercase;
+      color:var(--gold);
+      margin-bottom:1rem;
+    }
+
+    .projects-hero__title {
+      font-family:'Playfair Display';
+      font-size:clamp(2.6rem,5vw,4rem);
+      line-height:1.1;
+      margin-bottom:1rem;
+    }
+
+    .projects-hero__desc {
+      color:var(--muted);
+      max-width:520px;
+      margin:auto;
+      line-height:1.7;
+      font-weight:300;
+    }
+
+    /* CAROUSEL */
+    .projects-carousel {
+      position:relative;
+      padding:4rem 0;
+      overflow:hidden;
+    }
+
+    .carousel {
+      display:flex;
+      gap:1.6rem;
+      overflow-x:auto;
+      padding:2rem;
+      scroll-behavior:smooth;
+    }
+
+    .carousel::-webkit-scrollbar { display:none; }
+
+    .project-card {
+      flex:0 0 320px;
+      height:420px;
+      border-radius:10px;
+      overflow:hidden;
+      position:relative;
+      cursor:pointer;
+      background:var(--warm);
+      transition:transform .4s;
+    }
+
+    .project-card img {
+      width:100%;
+      height:100%;
+      object-fit:cover;
+      transition:transform .8s ease;
+      filter:brightness(.92);
+    }
+
+    .project-card:hover img {
+      transform:scale(1.06);
+    }
+
+    .project-card__overlay {
+      position:absolute;
+      inset:0;
+      background:linear-gradient(to top, rgba(0,0,0,.7), transparent);
+    }
+
+    .project-card__body {
+      position:absolute;
+      bottom:0;
+      padding:1.4rem;
+      color:white;
+    }
+
+    .project-card__title {
+      font-family:'Playfair Display';
+      font-size:1.4rem;
+    }
+
+    .project-card__year {
+      font-size:.8rem;
+      color:rgba(255,255,255,.7);
+      letter-spacing:.1em;
+    }
+
+    /* FLECHAS */
+    .arrow {
+      position:absolute;
+      top:50%;
+      transform:translateY(-50%);
+      width:46px;
+      height:46px;
+      border-radius:50%;
+      border:none;
+      background:rgba(255,255,255,.9);
+      cursor:pointer;
+      font-size:1.4rem;
+      z-index:10;
+    }
+
+    .arrow.left { left:20px; }
+    .arrow.right { right:20px; }
+
+    /* DETALLE */
+    .project-detail {
+      max-width:700px;
+      margin:3rem auto;
+      padding:3rem 2rem;
+      text-align:center;
+    }
+
+    .project-detail h2 {
+      font-family:'Playfair Display';
+      font-size:2.2rem;
+      margin-bottom:.5rem;
+    }
+
+    .project-detail .year {
+      color:var(--gold);
+      margin-bottom:1.5rem;
+    }
+
+    .project-detail p {
+      color:var(--muted);
+      line-height:1.8;
+      font-weight:300;
+    }
+
+    /* FRASE */
+    .projects-quote {
+      background:var(--dark);
+      color:white;
+      padding:4rem 2rem;
+      text-align:center;
+    }
+
+    .projects-quote p {
+      font-family:'Playfair Display';
+      font-style:italic;
+      font-size:1.8rem;
+      max-width:700px;
+      margin:auto;
+    }
+
+    /* CTA */
+    .projects-cta {
+      padding:5rem 2rem;
+      text-align:center;
+    }
+
+    .projects-cta h2 {
+      font-family:'Playfair Display';
+      font-size:2rem;
+      margin-bottom:1rem;
+    }
+
+    .projects-cta a {
+      display:inline-block;
+      margin-top:1.5rem;
+      padding:.9rem 2rem;
+      background:var(--dark);
+      color:white;
+      text-decoration:none;
+      letter-spacing:.1em;
+    }
+
+  </style>
+</head>
+
+<body>
+
+<div id="header-placeholder"></div>
+
+<!-- HERO -->
+<section class="projects-hero">
+  <p class="projects-hero__eyebrow">Proyectos</p>
+  <h1 class="projects-hero__title">
+    Espacios reales.<br><em>Historias vividas.</em>
+  </h1>
+  <p class="projects-hero__desc">
+    Cada proyecto nace de una idea, pero cobra sentido cuando alguien lo habita.
+  </p>
+</section>
+
+<!-- CAROUSEL -->
+<section class="projects-carousel">
+  <button class="arrow left">←</button>
+
+  <div class="carousel" id="carousel"></div>
+
+  <button class="arrow right">→</button>
+</section>
+
+<!-- DETALLE -->
+<section class="project-detail" id="projectDetail">
+  <h2 id="detailTitle"></h2>
+  <p class="year" id="detailYear"></p>
+  <p id="detailDescription"></p>
+</section>
+
+<!-- FRASE -->
+<div class="projects-quote">
+  <p>"El espacio no se diseña. Se descubre."</p>
+</div>
+
+<!-- CTA -->
+<section class="projects-cta">
+  <h2>¿Hacemos el tuyo?</h2>
+  <a href="#">Empezar proyecto</a>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="js/projects.js"></script>
+<script>
+// ── Carga header y footer ────────────────────────────────────────────────────
+document.addEventListener('DOMContentLoaded', function () {
+
+  const headerPromise = fetch('header.html')
+    .then(res => res.text())
+    .then(html => {
+      document.getElementById('header-placeholder').innerHTML = html;
+    });
+
+  fetch('footer.html')
+    .then(res => res.text())
+    .then(html => {
+      const el = document.getElementById('footer-placeholder');
+      if (el) el.innerHTML = html;
+    });
+
+  // ── Menú hamburguesa ───────────────────────────────────────────────────────
+  // Se inicializa DESPUÉS del fetch para que los elementos existan en el DOM
+  headerPromise.then(() => {
+    initMenu();
+  });
+
+});
+
+function initMenu() {
+  const toggle = document.getElementById('menuToggle');
+  const nav    = document.getElementById('nav');
+
+  if (!toggle || !nav) return;
+
+  function openMenu() {
+    nav.classList.add('open');
+    toggle.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeMenu() {
+    nav.classList.remove('open');
+    toggle.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  toggle.addEventListener('click', (e) => {
+    e.stopPropagation();
+    nav.classList.contains('open') ? closeMenu() : openMenu();
+  });
+
+  // Cierra al hacer clic en un enlace
+  nav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', closeMenu);
+  });
+
+  // Cierra al redimensionar a pantalla grande
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 900) closeMenu();
+  });
+
+  // NO cerramos en scroll — en móvil hace que no puedas abrir el menú
+  // si la página ya está en movimiento
+}
+</script>
+
+</body>
+</html>

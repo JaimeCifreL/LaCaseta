@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Casa Mediterránea",
+    "year": "2024",
+    "image": "img/carrusel1.jpg",
+    "description": "Reforma integral de vivienda con materiales naturales y luz mediterránea."
+  },
+  {
+    "title": "Oficina Creativa",
+    "year": "2023",
+    "image": "img/carrusel2.jpg",
+    "description": "Espacio de trabajo flexible con identidad visual fuerte."
+  },
+  {
+    "title": "Restaurante Minimal",
+    "year": "2022",
+    "image": "img/carrusel3.jpg",
+    "description": "Diseño interior basado en simplicidad y experiencia del usuario."
+  },
+  {
+    "title": "Terraza Exterior",
+    "year": "2024",
+    "image": "img/carrusel3.jpg",
+    "description": "Espacio exterior pensado para descanso y clima mediterráneo."
+  }
+]
