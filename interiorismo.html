@@ -291,13 +291,13 @@
   // ── Carga header y footer ────────────────────────────────────────────────────
 document.addEventListener('DOMContentLoaded', function () {
 
-  const headerPromise = fetch('components/header.html')
+  const headerPromise = fetch('header.html')
     .then(res => res.text())
     .then(html => {
       document.getElementById('header-placeholder').innerHTML = html;
     });
 
-  fetch('components/footer.html')
+  fetch('footer.html')
     .then(res => res.text())
     .then(html => {
       const el = document.getElementById('footer-placeholder');
